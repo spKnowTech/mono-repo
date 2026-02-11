@@ -1,0 +1,13 @@
+[project]
+name = "monorepo-devtools"
+version = "1.0.0"
+description = "Shared development tools for Mono-repo"
+
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["devtools"]
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"

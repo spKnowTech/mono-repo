@@ -1,0 +1,9 @@
+{
+  "name": "insta-clone-backend",
+  "version": "1.0.0",
+  "description": "This project was bootstrapped with Fastify-CLI.",
+  
+  "dependencies": {
+    "@mono-repo/shared-types": "^1.0.0"
+  }
+}

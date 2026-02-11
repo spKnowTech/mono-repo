@@ -1,0 +1,9 @@
+[tool.uv.index]
+name = "private-nexus"
+url = "http://localhost:8081/repository/pypi-private/simple"
+default = false
+
+[project]
+dependencies = [
+    "monorepo-devtools>=1.0.0",
+]
